@@ -40,8 +40,8 @@ export default function ProjectPage() {
         <h1>{p.name}</h1>
         <p className="lead">{p.category}</p>
         <p className="links">
-          {p.live_url && <a className="btn" href={p.live_url} target="_blank" rel="noopener noreferrer">Live website</a>}
-          {p.github_url && <a className="btn ghost" href={p.github_url} target="_blank" rel="noopener noreferrer">GitHub repository</a>}
+          {p.live_url && <a className="project-btn" href={p.live_url} target="_blank" rel="noopener noreferrer">Live website</a>}
+          {p.github_url && <a className="project-btn" href={p.github_url} target="_blank" rel="noopener noreferrer">GitHub repository</a>}
         </p>
       </header>
       <ProjectImage project={p} className="case-hero" />
