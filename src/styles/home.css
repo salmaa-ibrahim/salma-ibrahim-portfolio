@@ -6,7 +6,7 @@
 .reveal.is-visible { opacity: 1; transform: none; }
 .reveal .item { opacity: 0; transform: translateY(14px); transition: opacity .6s var(--ease), transform .6s var(--ease); transition-delay: calc(var(--i, 0) * 90ms + 120ms); }
 .reveal.is-visible .item { opacity: 1; transform: none; }
-.reveal[data-reveal='img'] { opacity: 1; transform: none; clip-path: inset(0 0 100% 0 round 2rem); transition: clip-path .9s var(--ease); }
+.reveal[data-reveal='img'] { opacity: 1; transform: none;  transition: clip-path .9s var(--ease); }
 .reveal[data-reveal='img'].is-visible { clip-path: inset(0 0 0 0 round 2rem); }
 
 /* ---------- Sections ---------- */
