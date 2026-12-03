@@ -293,6 +293,11 @@ h2 i {
     color: #6b1d28;
   }
 
+  html[data-theme="dark"] .outline-light.is-disabled {
+  color: #fff;
+  border-color: #fff;
+}
+
   /* .hero-actions .icon {
     display: none;
   } */
