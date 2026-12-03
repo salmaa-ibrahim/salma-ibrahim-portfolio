@@ -15,7 +15,7 @@ export default function Hero({ profile, resume }) {
             {resume ? (
               <a className="btn outline-light" href="/api/resume/download" download>Look at My CV <Icon name="file" size={16} /></a>
             ) : (
-              <span className="btn outline-light is-disabled" role="link" aria-disabled="true" title="The CV has not been uploaded yet (Admin → Resume)">Look at My CV <Icon name="file" size={16} /></span>
+              <span className=" outline-light is-disabled" role="link" aria-disabled="true" title="The CV has not been uploaded yet (Admin → Resume)">Look at My CV <Icon name="file" size={16} /></span>
             )}
           </div>
           <div className="hero-social rise" style={{ '--d': '320ms' }}>

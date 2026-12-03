@@ -151,6 +151,28 @@ h2 i {
   gap: 0.8rem;
   margin: 0.8rem 0 1.5rem;
 }
+
+.hero-actions span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  background: var(--accent);
+  color: var(--accent-ink);
+  padding: 0.8rem 1.5rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  font: 600 0.92rem var(--font);
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.25s var(--ease),
+    background-color 0.25s,
+    border-color 0.25s,
+    color 0.25s,
+    box-shadow 0.25s;
+}
+
 .hero-social {
   display: flex;
   gap: 0.8rem;
@@ -265,6 +287,12 @@ h2 i {
     background-color: #6b1d28;
     color: #fff;
   }
+
+  .hero-actions span {
+    background-color:transparent;
+    color: #6b1d28;
+  }
+
   /* .hero-actions .icon {
     display: none;
   } */
