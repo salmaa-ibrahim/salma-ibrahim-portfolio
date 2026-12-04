@@ -353,6 +353,11 @@ dl {
 .scrim {
   display: none;
 }
+
+ .nav .nav-cv {
+    margin: 0.5rem 0.4rem 0.2rem;
+        font-size: 0.64rem;
+  }
 @media (max-width: 62rem) {
   .burger {
     display: block;
